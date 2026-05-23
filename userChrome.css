@@ -1,0 +1,18 @@
+#TabsToolbar { visibility: collapse !important; }
+
+:root {
+  --arrowpanel-border-radius: 0px !important;
+  --button-border-radius: 0px !important;
+  --tab-border-radius: 0px !important;
+  --toolbarbutton-border-radius: 0px !important;
+  --panel-border-radius: 0px !important;
+}
+
+window,
+#main-window,
+#appcontent,
+#tabbrowser-tabpanels,
+.menupopup-arrowscrollbox,
+menupopup {
+  border-radius: 0px !important;
+}
